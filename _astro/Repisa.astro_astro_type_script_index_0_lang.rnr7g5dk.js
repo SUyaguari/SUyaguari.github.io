@@ -1,0 +1,1 @@
+import{t}from"./tab.DbqMlWfQ.js";t();var e=document.querySelector(`.repisa`);e.addEventListener(`show.bs.tab`,()=>e.classList.add(`cambio`));
