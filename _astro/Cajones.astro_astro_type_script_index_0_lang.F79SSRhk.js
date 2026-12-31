@@ -1,0 +1,1 @@
+import{t as e}from"./collapse.BwllvLG_.js";e();

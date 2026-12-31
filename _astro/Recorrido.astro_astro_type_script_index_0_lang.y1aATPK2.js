@@ -1,0 +1,1 @@
+import{t}from"./tab.DbqMlWfQ.js";t();var e=document.querySelector(`.recorrido`),n=e.querySelectorAll(`.carga`);e.querySelectorAll(`[data-estacion]`).forEach(t=>t.addEventListener(`show.bs.tab`,()=>{let r=Number(t.dataset.estacion);e.style.setProperty(`--i`,String(r)),n.forEach((t,e)=>t.classList.toggle(`puesta`,e===r)),t.scrollIntoView({block:`nearest`,inline:`center`})}));

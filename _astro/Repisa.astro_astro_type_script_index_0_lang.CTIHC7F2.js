@@ -1,0 +1,1 @@
+import{t}from"./tab.DbqMlWfQ.js";import{t as e}from"./collapse.BwllvLG_.js";t(),e();
